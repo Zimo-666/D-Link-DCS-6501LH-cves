@@ -1,4 +1,4 @@
-# [CVE-TBD] D-Link DCS-6501LH V3.03.02 Unauthenticated Heap Buffer Overflow in RTSP Request Parser
+# [CVE-2026-145890] D-Link DCS-6501LH V3.03.02 Unauthenticated Heap Buffer Overflow in RTSP Request Parser
 
 ## VulDB Submission Fields
 
@@ -225,5 +225,5 @@ request descriptor) is independent of those credential issues.
 ### Disclosure Status
 
 - Reported to the vendor: yes.
-- CVE assigned: no (CVE-TBD).
+- CVE assigned: CVE-2026-145890.
 - Public disclosure: this directory only; no public advisory yet.
