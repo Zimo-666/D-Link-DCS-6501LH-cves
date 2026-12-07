@@ -16,13 +16,13 @@ request) alongside the trigger, and PoC scripts are non-destructive.
 
 ## Advisories
 
-| # | Title | Type | CVSS 3.1 | Auth |
-|---|---|---|---|---|
-| 1 | [Heap buffer overflow in the RTSP request parser](01-rtsp-parser-heap-overflow) (port 554, ≥32 headers) | CWE-787 | 7.1 | none |
-| 2 | [Invalid free in RTSP Digest authentication](02-rtsp-digest-invalid-free) (port 554, `uri` parameter) | CWE-590 | 6.5 | none |
-| 3 | [Stack buffer overflow in the RTSP Digest `username` copy](03-rtsp-digest-username-overflow) (port 554, ≥352-byte username) | CWE-121 | 8.8 | none |
-| 4 | [Stack buffer overflow via StreamProxy `Content-Length` body copy](04-streamproxy-content-length-body-overflow) (port 7000, plaintext HTTP) | CWE-121 | 8.8 | none |
-| 5 | [Stack buffer overflow via StreamProxy `Content-Length` header line](05-streamproxy-content-length-header-overflow) (port 7000, plaintext HTTP) | CWE-121 | 8.8 | none |
+| # | CVE | Title | Type | CVSS 3.1 | Auth |
+|---|---|---|---|---|---|
+| 1 | [CVE-2026-145890](https://vuldb.com/vuln/450913) | [rtsp-parser-heap-overflow](01-rtsp-parser-heap-overflow) (port 554, ≥32 headers) | CWE-787 | 7.1 | none |
+| 2 | [CVE-2026-145891](https://vuldb.com/vuln/450914) | [rtsp-digest-invalid-free](02-rtsp-digest-invalid-free) (port 554, `uri` parameter) | CWE-590 | 6.5 | none |
+| 3 | [CVE-2026-145892](https://vuldb.com/vuln/450915) | [rtsp-digest-username-overflow](03-rtsp-digest-username-overflow) (port 554, ≥352-byte username) | CWE-121 | 8.8 | none |
+| 4 | [CVE-2026-145893](https://vuldb.com/vuln/450916) | [streamproxy-content-length-body-overflow](04-streamproxy-content-length-body-overflow) (port 7000, plaintext HTTP) | CWE-121 | 8.8 | none |
+| 5 | [CVE-2026-145894](https://vuldb.com/vuln/450917) | [streamproxy-content-length-header-overflow](05-streamproxy-content-length-header-overflow) (port 7000, plaintext HTTP) | CWE-121 | 8.8 | none |
 
 Issues 1–3 affect the RTSP server (TCP 554, enabled by default); issues 4–5
 affect the mydlink StreamProxy listener (TCP 7000, started during normal
