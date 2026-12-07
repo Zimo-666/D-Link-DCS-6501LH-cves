@@ -1,4 +1,4 @@
-# [CVE-TBD] D-Link DCS-6501LH V3.03.02 Unauthenticated Stack Buffer Overflow in StreamProxy Content-Length Parsing
+# [CVE-2026-145894] D-Link DCS-6501LH V3.03.02 Unauthenticated Stack Buffer Overflow in StreamProxy Content-Length Parsing
 
 ## VulDB Submission Fields
 
@@ -153,5 +153,5 @@ present, and fixed independently.
 ### Disclosure Status
 
 - Reported to the vendor: yes.
-- CVE assigned: no (CVE-TBD).
+- CVE assigned: CVE-2026-145894.
 - Public disclosure: this directory only; no public advisory yet.
