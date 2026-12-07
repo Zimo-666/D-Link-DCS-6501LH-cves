@@ -1,4 +1,4 @@
-# [CVE-TBD] D-Link DCS-6501LH V3.03.02 Unauthenticated Stack Buffer Overflow in RTSP Digest Authentication
+# [CVE-2026-145892] D-Link DCS-6501LH V3.03.02 Unauthenticated Stack Buffer Overflow in RTSP Digest Authentication
 
 ## VulDB Submission Fields
 
@@ -172,5 +172,5 @@ reported separately.
 ### Disclosure Status
 
 - Reported to the vendor: yes.
-- CVE assigned: no (CVE-TBD).
+- CVE assigned: CVE-2026-145892.
 - Public disclosure: this directory only; no public advisory yet.
