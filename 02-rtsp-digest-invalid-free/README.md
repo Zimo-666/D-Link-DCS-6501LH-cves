@@ -1,4 +1,4 @@
-# [CVE-TBD] D-Link DCS-6501LH V3.03.02 Invalid Free in RTSP Digest Authentication
+# [CVE-2026-145891] D-Link DCS-6501LH V3.03.02 Invalid Free in RTSP Digest Authentication
 
 ## VulDB Submission Fields
 
@@ -149,5 +149,5 @@ for the same product (different function, different root cause, different fix).
 ### Disclosure Status
 
 - Reported to the vendor: yes.
-- CVE assigned: no (CVE-TBD).
+- CVE assigned: CVE-2026-145891.
 - Public disclosure: this directory only; no public advisory yet.
